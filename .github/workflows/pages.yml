@@ -38,7 +38,7 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Build website
         run: npm run build
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: docs/site/dist
 
